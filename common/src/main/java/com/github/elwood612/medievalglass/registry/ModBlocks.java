@@ -59,6 +59,7 @@ public class ModBlocks {
         BLOCK_MAP.put("warped_framed_glass_pane", BlockType.EIGHTWAY_PANE);
         BLOCK_MAP.put("bamboo_framed_glass_pane", BlockType.EIGHTWAY_PANE);
         BLOCK_MAP.put("pale_oak_framed_glass_pane", BlockType.EIGHTWAY_PANE);
+        BLOCK_MAP.put("poplar_framed_glass_pane", BlockType.EIGHTWAY_PANE);
 
         BLOCK_MAP.put("heart_leaded_glass_pane", BlockType.REGULAR_PANE);
         BLOCK_MAP.put("pickaxe_leaded_glass_pane", BlockType.REGULAR_PANE);
