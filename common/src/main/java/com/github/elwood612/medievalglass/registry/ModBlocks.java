@@ -1,6 +1,6 @@
 package com.github.elwood612.medievalglass.registry;
 
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 
@@ -10,7 +10,7 @@ public class ModBlocks {
 
     public static final BlockBehaviour.Properties GLASS_PROPERTIES = BlockBehaviour.Properties.of()
             .mapColor(MapColor.STONE)
-            .sound(SoundType.GLASS)
+            .sound(BlockSoundSets.GLASS)
             .strength(2.0f, 0.3f)
             .noOcclusion();
 
